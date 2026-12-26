@@ -1,0 +1,15 @@
+WEEK 01 DATASET AUDIT
+=====================
+
+Total Images: 7470
+Total Reports: 3955
+Matched Images: 7470
+Unmatched Images: 0
+Unmatched Reports: 104
+Unmatched Image References: 0
+Missing Findings: 997
+Missing Impression: 52
+Missing Finding Labels: 0
+
+Patient ID: Not separately verified
+Study ID: Not separately verified
