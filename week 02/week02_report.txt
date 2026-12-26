@@ -1,0 +1,16 @@
+WEEK 02 IMAGE PREPROCESSING REPORT
+
+Total PNG Images Found: 7470
+Sample Images Processed: 6
+Resolution 1: 224 x 224
+Resolution 2: 512 x 512
+Normalization: Min-Max
+Contrast Factor: 1.10
+Resizing Method: LANCZOS
+Aspect Ratio: Preserved
+Padding: Black and centered
+Rotation: Not Applied
+Flipping: Not Applied
+Loader: Implemented and tested
+Original Images Were Not Modified.
+Processed Images Were Saved Separately.
